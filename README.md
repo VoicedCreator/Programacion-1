@@ -81,11 +81,7 @@ Hasta luego.
 
 ## Captura de pantalla
 
-Guarda una captura de la ejecución de Genio y Figura con este nombre dentro de una carpeta `capturas` en la raíz del repositorio:
-
 `capturas/genio-y-figura.png`
-
-Cuando agregues el archivo, esta referencia mostrará la imagen en GitHub:
 
 ![Ejecución de Genio y Figura](capturas/genio-y-figura.png)
 
