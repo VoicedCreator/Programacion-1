@@ -1,5 +1,5 @@
 // Nombre del archivo: CURPClave.psc
-//Descripción: El usuario ingresa sus datos personales y se le proporcionan los primeros 16 carácteres de su CURP"
+//Descripciï¿½n: El usuario ingresa sus datos personales y se le proporcionan los primeros 16 carï¿½cteres de su CURP"
 //Autor: Ossiel Lizarraga Jimenez, Ricardo Medina Cordova
 //Fecha: 11/10/2026
 
@@ -37,10 +37,10 @@ Funcion pfinal <- ultimoscaracteres (ape1, ape2, nom1 )
 	primerconsonante<-falso
 	mientras i <= Longitud(ape1) y primerconsonante = falso
 		consonante<-SubCadena(ape1,i,i)
-		si consonante='A' o consonante='E' o consonante='O' o consonante='I' o consonante='U' o consonante='Á' o consonante='É' o consonante='Í' o consonante='Ó' o consonante='Ú' o consonante='Ü' o consonante=' '
+		si consonante='A' o consonante='E' o consonante='O' o consonante='I' o consonante='U' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante=' '
 			i<-i+1
 		SiNo
-			si consonante = 'Ñ' Entonces
+			si consonante = 'ï¿½' Entonces
 				consonante <- 'X'
 			FinSi
 			pfinal<-Concatenar(pfinal, consonante)
@@ -59,10 +59,10 @@ Funcion pfinal <- ultimoscaracteres (ape1, ape2, nom1 )
 		primerconsonante<-falso
 		mientras i <= Longitud(ape2) y primerconsonante = falso
 			consonante<-SubCadena(ape2,i,i)
-			si consonante='A' o consonante='E' o consonante='O' o consonante='I' o consonante='U' o consonante='Á' o consonante='É' o consonante='Í' o consonante='Ó' o consonante='Ú' o consonante='Ü' o consonante=' '
+			si consonante='A' o consonante='E' o consonante='O' o consonante='I' o consonante='U' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante=' '
 				i<-i+1
 			SiNo
-				si consonante = 'Ñ' Entonces
+				si consonante = 'ï¿½' Entonces
 					consonante <- 'X'
 				FinSi
 				pfinal<-Concatenar(pfinal, consonante)
@@ -94,10 +94,10 @@ Funcion pfinal <- ultimoscaracteres (ape1, ape2, nom1 )
 	primerconsonante<-falso
 	mientras i <= Longitud(nom_procesado) y primerconsonante = falso
 		consonante<-SubCadena(nom_procesado,i,i)
-		si consonante='A' o consonante='E' o consonante='O' o consonante='I' o consonante='U' o consonante='Á' o consonante='É' o consonante='Í' o consonante='Ó' o consonante='Ú' o consonante='Ü' o consonante=' '
+		si consonante='A' o consonante='E' o consonante='O' o consonante='I' o consonante='U' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante='ï¿½' o consonante=' '
 			i<-i+1
 		SiNo
-			si consonante = 'Ñ' Entonces
+			si consonante = 'ï¿½' Entonces
 				consonante <- 'X'
 			FinSi
 			pfinal<-Concatenar(pfinal, consonante)
@@ -254,7 +254,7 @@ Funcion p1_4 <- primcuatro ( nom1,ape1,ape2)
 	p2<-'X'
 	mientras i <= Longitud(ape1_proc) y primervocal = falso
 		p2<-SubCadena(ape1_proc,i,i)
-		si p2= 'A' o p2='E' o p2='O' o p2='I' o p2='U' o p2='Á' o p2='É' o p2='Í' o p2='Ó' o p2='Ú' o p2='Ü'
+		si p2= 'A' o p2='E' o p2='O' o p2='I' o p2='U' o p2='ï¿½' o p2='ï¿½' o p2='ï¿½' o p2='ï¿½' o p2='ï¿½' o p2='ï¿½'
 			primervocal<-Verdadero
 		SiNo
 			i<-i+1
@@ -265,7 +265,7 @@ Funcion p1_4 <- primcuatro ( nom1,ape1,ape2)
 	FinSi
 	
 	init_ape1 <- SubCadena(ape1_proc,1,1)
-	si init_ape1 = 'Ñ' o init_ape1 = '/' o init_ape1 = '-' o init_ape1 = '.' Entonces
+	si init_ape1 = 'ï¿½' o init_ape1 = '/' o init_ape1 = '-' o init_ape1 = '.' Entonces
 		init_ape1 <- 'X'
 	FinSi
 	
@@ -277,13 +277,13 @@ Funcion p1_4 <- primcuatro ( nom1,ape1,ape2)
 		init_ape2 <- 'X'
 	sino
 		init_ape2 <- SubCadena(ape2,1,1)
-		si init_ape2 = 'Ñ' o init_ape2 = '/' o init_ape2 = '-' o init_ape2 = '.' Entonces
+		si init_ape2 = 'ï¿½' o init_ape2 = '/' o init_ape2 = '-' o init_ape2 = '.' Entonces
 			init_ape2 <- 'X'
 		FinSi
 	FinSi
 	
 	init_nom <- SubCadena(nom_procesado,1,1)
-	si init_nom = 'Ñ' o init_nom = '/' o init_nom = '-' o init_nom = '.' Entonces
+	si init_nom = 'ï¿½' o init_nom = '/' o init_nom = '-' o init_nom = '.' Entonces
 		init_nom <- 'X'
 	FinSi
 	
@@ -309,14 +309,14 @@ Proceso CURPClave
 	FinMientras
 	Escribir "Ingrese su segundo apellido (si no tiene, presione Enter): "
 	leer ape2
-	Escribir "Ingrese año de nacimiento en el formato XXXX: "
+	Escribir "Ingrese aï¿½o de nacimiento en el formato XXXX: "
 	leer anio
 	mientras anio<1898 o anio>2026
-		Escribir "Ingrese año de nacimiento en el formato XXXX: "
+		Escribir "Ingrese aï¿½o de nacimiento en el formato XXXX: "
 		leer anio
 	FinMientras
 	
-	Escribir "Ingrese número de mes: "
+	Escribir "Ingrese nï¿½mero de mes: "
 	Escribir "1. Enero"
 	Escribir "2. Febrero"
 	Escribir "3. Marzo"
@@ -331,48 +331,48 @@ Proceso CURPClave
 	Escribir "12. Diciembre"
 	leer mes
 	mientras mes<1 o mes>12
-		Escribir "Ingrese un número de mes válido: "
+		Escribir "Ingrese un nï¿½mero de mes vï¿½lido: "
 		leer mes
 	FinMientras
 	
-	Escribir "Ingrese día de nacimiento: "
+	Escribir "Ingrese dï¿½a de nacimiento: "
 	leer dia
 	
 	//Filtros de dias validos
 	Si mes = 1 o mes = 3 o mes = 5 o mes = 7 o mes = 8 o mes = 10 o mes = 12 Entonces
 		Mientras dia<1 o dia>31 Hacer
-			Escribir "Ingrese día válido: "
+			Escribir "Ingrese dï¿½a vï¿½lido: "
 			leer dia
 		FinMientras
 	SiNo si mes = 4 o mes = 6 o mes = 9 o mes = 11 Entonces
 			Mientras dia<1 o dia>30 Hacer
-				Escribir "Ingrese día válido: "
+				Escribir "Ingrese dï¿½a vï¿½lido: "
 				leer dia
 			FinMientras
 		SiNo
 			esBisiesto <- (anio MOD 4 = 0 Y anio MOD 100 <> 0) O (anio MOD 400 = 0)
 			Si esBisiesto Entonces
 				Mientras dia<1 o dia>29 Hacer
-					Escribir "Ingrese día válido: "
+					Escribir "Ingrese dï¿½a vï¿½lido: "
 					leer dia
 				FinMientras
 			SiNo
 				Mientras dia<1 o dia>28 Hacer
-					Escribir "Ingrese día válido: "
+					Escribir "Ingrese dï¿½a vï¿½lido: "
 					leer dia
 				FinMientras
 			FinSi
 		FinSi
 	FinSi
 	
-	Escribir "Ingrese número 1 si su género es hombre o número 2 si su género es mujer:"
+	Escribir "Ingrese nï¿½mero 1 si su gï¿½nero es hombre o nï¿½mero 2 si su gï¿½nero es mujer:"
 	leer genero
 	mientras genero < 1 o genero > 2
-		Escribir "Ingrese un número válido de su género: "
+		Escribir "Ingrese un nï¿½mero vï¿½lido de su gï¿½nero: "
 		leer genero
 	Finmientras
 	
-	Escribir "Ingrese número correspondiente a su estado: "
+	Escribir "Ingrese nï¿½mero correspondiente a su estado: "
 	Escribir "1. Aguascalientes"
 	Escribir "2. Baja California"
 	Escribir "3. Baja California Sur"
@@ -387,28 +387,29 @@ Proceso CURPClave
 	Escribir "12. Guerrero"
 	Escribir "13. Hidalgo"
 	Escribir "14. Jalisco"
-	Escribir "15. Estado de México"
-	Escribir "16. Michoacán"
+	Escribir "15. Estado de Mï¿½xico"
+	Escribir "16. Michoacï¿½n"
 	Escribir "17. Morelos"
 	Escribir "18. Nayarit"
-	Escribir "19. Nuevo León"
+	Escribir "19. Nuevo Leï¿½n"
 	Escribir "20. Oaxaca"
 	Escribir "21. Puebla"
-	Escribir "22. Querétaro"
+	Escribir "22. Querï¿½taro"
 	Escribir "23. Quintana Roo"
-	Escribir "24. San Luis Potosí"
+	Escribir "24. San Luis Potosï¿½"
 	Escribir "25. Sinaloa"
 	Escribir "26. Sonora"
 	Escribir "27. Tabasco"
 	Escribir "28. Tamaulipas"
 	Escribir "29. Tlaxcala"
 	Escribir "30. Veracruz"
-	Escribir "31. Yucatán"
+	Escribir "31. Yucatï¿½n"
 	Escribir "32. Zacatecas"
 	Escribir "33. Nacido fuera de territorio nacional"
+	# Comprueba que el dato ingresado sea valido
 	leer entidad
 	mientras entidad < 1 o entidad > 33
-		Escribir "Ingrese un número válido correspondiente a su estado: "
+		Escribir "Ingrese un nï¿½mero vï¿½lido correspondiente a su estado: "
 		leer entidad
 	finmientras
 	
